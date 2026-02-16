@@ -1,0 +1,476 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "base", "base.vcxproj", "{8078947C-6CAF-950D-159C-7B1001B2110F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "fragments", "fragments.vcxproj", "{AC6F04B4-18DA-B82A-6118-6AD0CDC1967F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "image_viewer", "image_viewer.vcxproj", "{596CBB7C-45CF-4A21-EE54-83D7DA9616A4}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "libgkit", "libgkit.vcxproj", "{6B9A6679-D779-E514-E091-70EB4CF04B76}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "min_data", "min_data.vcxproj", "{E2E7E4AD-CEB4-3FB9-F7CD-2D61E3F97447}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "shader_kit", "shader_kit.vcxproj", "{433C8AE3-2FF4-CB30-98FB-A48C84D26621}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "shader_kit_debug", "shader_kit_debug.vcxproj", "{49DBA993-35D4-C8E5-5E06-AE6A4A5EA8F1}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tp", "tp.vcxproj", "{A9795900-9505-880B-FEB3-880BEA5E880B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tp4", "tp4.vcxproj", "{FDAE880B-69B8-887C-F233-9F7C5E3C947C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto1", "tuto1.vcxproj", "{E23E7410-4E53-9CC1-17D5-3F2183A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto10", "tuto10.vcxproj", "{521BFC1E-3EBD-26F5-2778-3A4913B9AD45}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto1GL", "tuto1GL.vcxproj", "{D5887FFE-4168-FE99-4A80-8970B6DE64FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto2", "tuto2.vcxproj", "{E33E7410-4F53-9CC1-18D5-3F2184A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto2GL", "tuto2GL.vcxproj", "{168D7FFE-826C-FE99-8B84-8970F7E264FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto2GL_app", "tuto2GL_app.vcxproj", "{96EB411F-02A1-BA14-8B95-B4EBF749B118}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto3", "tuto3.vcxproj", "{E43E7410-5053-9CC1-19D5-3F2185A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto3GL", "tuto3GL.vcxproj", "{57917FFE-C370-FE99-CC88-897038E764FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto3GL_reflect", "tuto3GL_reflect.vcxproj", "{7BC4B306-E74F-21CB-F060-A4BF5C6B7DCB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto4", "tuto4.vcxproj", "{E53E7410-5153-9CC1-1AD5-3F2186A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto4GL", "tuto4GL.vcxproj", "{98957FFE-0475-FE99-0D8D-897079EB64FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto4GL_normals", "tuto4GL_normals.vcxproj", "{93BF5470-FF4A-C234-085C-452974661E35}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto5", "tuto5.vcxproj", "{E63E7410-5253-9CC1-1BD5-3F2187A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto5GL", "tuto5GL.vcxproj", "{D9997FFE-4579-FE99-4E91-8970BAEF64FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto5GL_multi", "tuto5GL_multi.vcxproj", "{635EBC55-CF1E-388C-9859-810904D97C68}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto5GL_sampler", "tuto5GL_sampler.vcxproj", "{4CC49355-B84F-011A-C160-840E2D6B5D1A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto5GL_samplers", "tuto5GL_samplers.vcxproj", "{3F4E0C08-2B47-2B5A-5479-10DF40D10A66}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto6", "tuto6.vcxproj", "{E73E7410-5353-9CC1-1CD5-3F2188A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto6GL", "tuto6GL.vcxproj", "{1A9E7FFE-867D-FE99-8F95-8970FBF364FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto6GL_buffer", "tuto6GL_buffer.vcxproj", "{1377A6F7-FF44-9AFD-E8D8-0A24D4457662}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto7", "tuto7.vcxproj", "{E83E7410-5453-9CC1-1DD5-3F2189A898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto7_camera", "tuto7_camera.vcxproj", "{B0760F12-9CD9-9EB6-455F-D76C31A16A39}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto8", "tuto8.vcxproj", "{E93E7410-5553-9CC1-1ED5-3F218AA898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto9", "tuto9.vcxproj", "{EA3E7410-5653-9CC1-1FD5-3F218BA898F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto9_buffers", "tuto9_buffers.vcxproj", "{B6CA251E-228B-A154-EBC5-EAD15745E630}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto9_groups", "tuto9_groups.vcxproj", "{29C01CF5-1523-AC99-BEA8-E44FAAEA771C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto9_materials", "tuto9_materials.vcxproj", "{8BC437FF-F74F-A5C3-0061-28B86C6B01C4}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto9_texture1", "tuto9_texture1.vcxproj", "{0B44DFDA-F711-D3E0-E0A5-4307CC12AF45}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto9_textures", "tuto9_textures.vcxproj", "{4D44DFDA-3912-D3E0-22A6-43070E13AF45}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_bvh", "tuto_bvh.vcxproj", "{90558ACE-7C22-E5D9-A53B-D38191671A68}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_bvh2", "tuto_bvh2.vcxproj", "{C207D59F-2E72-8916-77B0-3ABCE359676B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_bvh2_gltf", "tuto_bvh2_gltf.vcxproj", "{AE9E8BEC-9A6C-7FF2-8300-F0186F6D5B57}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_bvh2_gltf_brdf", "tuto_bvh2_gltf_brdf.vcxproj", "{ABC24EA7-1724-2CB5-A091-72670CF26274}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_compute_buffer", "tuto_compute_buffer.vcxproj", "{86514C6D-F2B2-297B-7B20-702DE780603A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_compute_image", "tuto_compute_image.vcxproj", "{EFB136B6-DB95-F70B-44F6-F15E30F9E18D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_count_buffer", "tuto_count_buffer.vcxproj", "{725D21EB-DE73-1F81-27EB-AAA29340F008}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_cubemap", "tuto_cubemap.vcxproj", "{8D5D4C5A-79C0-DBFE-2246-14B50E88A781}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_decal", "tuto_decal.vcxproj", "{C9CF909A-B587-D2E7-1E8F-AB430A666DD8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_deferred_decal", "tuto_deferred_decal.vcxproj", "{E9BAC900-551C-A70E-DE89-EDC04AEADDCD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_draw_cubemap", "tuto_draw_cubemap.vcxproj", "{DABC3371-46D3-3107-8F4A-BD28FB9F028F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_dynamic_cubemap", "tuto_dynamic_cubemap.vcxproj", "{51671B88-3DF6-A451-E614-B94CD282B5F7}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_englobant", "tuto_englobant.vcxproj", "{0ADD6123-F6AA-5529-DF3E-C64FCBAB318E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_framebuffer", "tuto_framebuffer.vcxproj", "{9569CA49-8162-E99B-AA94-CE2096ECC8A7}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_histogram1_compute", "tuto_histogram1_compute.vcxproj", "{8B27D913-F75E-21AB-0069-85CE6C1F48A4}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_histogram2_compute", "tuto_histogram2_compute.vcxproj", "{8C985588-F8CF-9D1F-01DA-01436D90C418}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_histogram_compute", "tuto_histogram_compute.vcxproj", "{9A7EB6D3-8678-DF25-6FE5-75365B7E4592}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_is", "tuto_is.vcxproj", "{0C5180FE-7830-FF99-8148-8A70EDA665FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_mdi", "tuto_mdi.vcxproj", "{0A828ACE-F64E-E5D9-1F68-D3810B941A68}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_mdi_count", "tuto_mdi_count.vcxproj", "{92CD8207-7E9B-760D-672F-E733539C5272}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_mdi_elements", "tuto_mdi_elements.vcxproj", "{E6B6252D-52CD-23C3-9B44-AFE4079AF44A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_mdi_elements_count", "tuto_mdi_elements_count.vcxproj", "{6E37C1A9-DA6E-0941-E378-6D644F2F303A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_pad", "tuto_pad.vcxproj", "{658E8ACE-515B-E5D9-7A74-D38166A01A68}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_ray_gltf", "tuto_ray_gltf.vcxproj", "{28C25DAD-9482-D9E3-5DBD-2261C93C1EC0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_rayons", "tuto_rayons.vcxproj", "{4CEC160D-B8A1-8F02-4196-89D9AD4A8606}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_raytrace_compute", "tuto_raytrace_compute.vcxproj", "{474D9AE0-B3B9-55DB-7CAD-ED38E8D87743}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_raytrace_fragment", "tuto_raytrace_fragment.vcxproj", "{BEC5F282-AABF-1BD5-932C-B2E57FC58141}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_read_buffer", "tuto_read_buffer.vcxproj", "{85A16B39-719A-8A8B-9ACC-6F1086246A97}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_shadows", "tuto_shadows.vcxproj", "{E97F8A0B-D5E2-19B0-7E68-52666AAAE532}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_storage", "tuto_storage.vcxproj", "{252E8D28-1191-1CCD-BA16-5583A658E84F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_storage_buffer", "tuto_storage_buffer.vcxproj", "{BE2CA6DF-2A8E-83ED-B3FB-C99F1F5CBAAC}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_storage_texture", "tuto_storage_texture.vcxproj", "{D52AFF19-C1B9-88E3-6AD8-9CDE56469989}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_stream", "tuto_stream.vcxproj", "{9CE3BF10-0899-3806-918D-32DDFD412F0A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_time", "tuto_time.vcxproj", "{1FB0DE9F-8B1A-9316-D458-44BC4002716B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_transformations", "tuto_transformations.vcxproj", "{FABE8479-E64D-0E43-8F6C-223E7BDA1EE9}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_transformations_camera", "tuto_transformations_camera.vcxproj", "{82EE3030-EEFB-5E16-77E2-5A01E3EE2ACD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_transformations_lookat", "tuto_transformations_lookat.vcxproj", "{63E32D46-CFF0-5B2C-58D7-5717C4E327E3}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_uniform_buffers", "tuto_uniform_buffers.vcxproj", "{1C5B40AB-08EA-C974-B108-DE6F9D76DA1A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tuto_vertex_compute", "tuto_vertex_compute.vcxproj", "{AA92FC1C-16F4-D92A-9F61-20DD0BC210EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		debug|x64 = debug|x64
+		release|x64 = release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8078947C-6CAF-950D-159C-7B1001B2110F}.debug|x64.ActiveCfg = debug|x64
+		{8078947C-6CAF-950D-159C-7B1001B2110F}.debug|x64.Build.0 = debug|x64
+		{8078947C-6CAF-950D-159C-7B1001B2110F}.release|x64.ActiveCfg = release|x64
+		{8078947C-6CAF-950D-159C-7B1001B2110F}.release|x64.Build.0 = release|x64
+		{AC6F04B4-18DA-B82A-6118-6AD0CDC1967F}.debug|x64.ActiveCfg = debug|x64
+		{AC6F04B4-18DA-B82A-6118-6AD0CDC1967F}.debug|x64.Build.0 = debug|x64
+		{AC6F04B4-18DA-B82A-6118-6AD0CDC1967F}.release|x64.ActiveCfg = release|x64
+		{AC6F04B4-18DA-B82A-6118-6AD0CDC1967F}.release|x64.Build.0 = release|x64
+		{596CBB7C-45CF-4A21-EE54-83D7DA9616A4}.debug|x64.ActiveCfg = debug|x64
+		{596CBB7C-45CF-4A21-EE54-83D7DA9616A4}.debug|x64.Build.0 = debug|x64
+		{596CBB7C-45CF-4A21-EE54-83D7DA9616A4}.release|x64.ActiveCfg = release|x64
+		{596CBB7C-45CF-4A21-EE54-83D7DA9616A4}.release|x64.Build.0 = release|x64
+		{6B9A6679-D779-E514-E091-70EB4CF04B76}.debug|x64.ActiveCfg = debug|x64
+		{6B9A6679-D779-E514-E091-70EB4CF04B76}.debug|x64.Build.0 = debug|x64
+		{6B9A6679-D779-E514-E091-70EB4CF04B76}.release|x64.ActiveCfg = release|x64
+		{6B9A6679-D779-E514-E091-70EB4CF04B76}.release|x64.Build.0 = release|x64
+		{E2E7E4AD-CEB4-3FB9-F7CD-2D61E3F97447}.debug|x64.ActiveCfg = debug|x64
+		{E2E7E4AD-CEB4-3FB9-F7CD-2D61E3F97447}.debug|x64.Build.0 = debug|x64
+		{E2E7E4AD-CEB4-3FB9-F7CD-2D61E3F97447}.release|x64.ActiveCfg = release|x64
+		{E2E7E4AD-CEB4-3FB9-F7CD-2D61E3F97447}.release|x64.Build.0 = release|x64
+		{433C8AE3-2FF4-CB30-98FB-A48C84D26621}.debug|x64.ActiveCfg = debug|x64
+		{433C8AE3-2FF4-CB30-98FB-A48C84D26621}.debug|x64.Build.0 = debug|x64
+		{433C8AE3-2FF4-CB30-98FB-A48C84D26621}.release|x64.ActiveCfg = release|x64
+		{433C8AE3-2FF4-CB30-98FB-A48C84D26621}.release|x64.Build.0 = release|x64
+		{49DBA993-35D4-C8E5-5E06-AE6A4A5EA8F1}.debug|x64.ActiveCfg = debug|x64
+		{49DBA993-35D4-C8E5-5E06-AE6A4A5EA8F1}.debug|x64.Build.0 = debug|x64
+		{49DBA993-35D4-C8E5-5E06-AE6A4A5EA8F1}.release|x64.ActiveCfg = release|x64
+		{49DBA993-35D4-C8E5-5E06-AE6A4A5EA8F1}.release|x64.Build.0 = release|x64
+		{A9795900-9505-880B-FEB3-880BEA5E880B}.debug|x64.ActiveCfg = debug|x64
+		{A9795900-9505-880B-FEB3-880BEA5E880B}.debug|x64.Build.0 = debug|x64
+		{A9795900-9505-880B-FEB3-880BEA5E880B}.release|x64.ActiveCfg = release|x64
+		{A9795900-9505-880B-FEB3-880BEA5E880B}.release|x64.Build.0 = release|x64
+		{FDAE880B-69B8-887C-F233-9F7C5E3C947C}.debug|x64.ActiveCfg = debug|x64
+		{FDAE880B-69B8-887C-F233-9F7C5E3C947C}.debug|x64.Build.0 = debug|x64
+		{FDAE880B-69B8-887C-F233-9F7C5E3C947C}.release|x64.ActiveCfg = release|x64
+		{FDAE880B-69B8-887C-F233-9F7C5E3C947C}.release|x64.Build.0 = release|x64
+		{E23E7410-4E53-9CC1-17D5-3F2183A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E23E7410-4E53-9CC1-17D5-3F2183A898F2}.debug|x64.Build.0 = debug|x64
+		{E23E7410-4E53-9CC1-17D5-3F2183A898F2}.release|x64.ActiveCfg = release|x64
+		{E23E7410-4E53-9CC1-17D5-3F2183A898F2}.release|x64.Build.0 = release|x64
+		{521BFC1E-3EBD-26F5-2778-3A4913B9AD45}.debug|x64.ActiveCfg = debug|x64
+		{521BFC1E-3EBD-26F5-2778-3A4913B9AD45}.debug|x64.Build.0 = debug|x64
+		{521BFC1E-3EBD-26F5-2778-3A4913B9AD45}.release|x64.ActiveCfg = release|x64
+		{521BFC1E-3EBD-26F5-2778-3A4913B9AD45}.release|x64.Build.0 = release|x64
+		{D5887FFE-4168-FE99-4A80-8970B6DE64FB}.debug|x64.ActiveCfg = debug|x64
+		{D5887FFE-4168-FE99-4A80-8970B6DE64FB}.debug|x64.Build.0 = debug|x64
+		{D5887FFE-4168-FE99-4A80-8970B6DE64FB}.release|x64.ActiveCfg = release|x64
+		{D5887FFE-4168-FE99-4A80-8970B6DE64FB}.release|x64.Build.0 = release|x64
+		{E33E7410-4F53-9CC1-18D5-3F2184A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E33E7410-4F53-9CC1-18D5-3F2184A898F2}.debug|x64.Build.0 = debug|x64
+		{E33E7410-4F53-9CC1-18D5-3F2184A898F2}.release|x64.ActiveCfg = release|x64
+		{E33E7410-4F53-9CC1-18D5-3F2184A898F2}.release|x64.Build.0 = release|x64
+		{168D7FFE-826C-FE99-8B84-8970F7E264FB}.debug|x64.ActiveCfg = debug|x64
+		{168D7FFE-826C-FE99-8B84-8970F7E264FB}.debug|x64.Build.0 = debug|x64
+		{168D7FFE-826C-FE99-8B84-8970F7E264FB}.release|x64.ActiveCfg = release|x64
+		{168D7FFE-826C-FE99-8B84-8970F7E264FB}.release|x64.Build.0 = release|x64
+		{96EB411F-02A1-BA14-8B95-B4EBF749B118}.debug|x64.ActiveCfg = debug|x64
+		{96EB411F-02A1-BA14-8B95-B4EBF749B118}.debug|x64.Build.0 = debug|x64
+		{96EB411F-02A1-BA14-8B95-B4EBF749B118}.release|x64.ActiveCfg = release|x64
+		{96EB411F-02A1-BA14-8B95-B4EBF749B118}.release|x64.Build.0 = release|x64
+		{E43E7410-5053-9CC1-19D5-3F2185A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E43E7410-5053-9CC1-19D5-3F2185A898F2}.debug|x64.Build.0 = debug|x64
+		{E43E7410-5053-9CC1-19D5-3F2185A898F2}.release|x64.ActiveCfg = release|x64
+		{E43E7410-5053-9CC1-19D5-3F2185A898F2}.release|x64.Build.0 = release|x64
+		{57917FFE-C370-FE99-CC88-897038E764FB}.debug|x64.ActiveCfg = debug|x64
+		{57917FFE-C370-FE99-CC88-897038E764FB}.debug|x64.Build.0 = debug|x64
+		{57917FFE-C370-FE99-CC88-897038E764FB}.release|x64.ActiveCfg = release|x64
+		{57917FFE-C370-FE99-CC88-897038E764FB}.release|x64.Build.0 = release|x64
+		{7BC4B306-E74F-21CB-F060-A4BF5C6B7DCB}.debug|x64.ActiveCfg = debug|x64
+		{7BC4B306-E74F-21CB-F060-A4BF5C6B7DCB}.debug|x64.Build.0 = debug|x64
+		{7BC4B306-E74F-21CB-F060-A4BF5C6B7DCB}.release|x64.ActiveCfg = release|x64
+		{7BC4B306-E74F-21CB-F060-A4BF5C6B7DCB}.release|x64.Build.0 = release|x64
+		{E53E7410-5153-9CC1-1AD5-3F2186A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E53E7410-5153-9CC1-1AD5-3F2186A898F2}.debug|x64.Build.0 = debug|x64
+		{E53E7410-5153-9CC1-1AD5-3F2186A898F2}.release|x64.ActiveCfg = release|x64
+		{E53E7410-5153-9CC1-1AD5-3F2186A898F2}.release|x64.Build.0 = release|x64
+		{98957FFE-0475-FE99-0D8D-897079EB64FB}.debug|x64.ActiveCfg = debug|x64
+		{98957FFE-0475-FE99-0D8D-897079EB64FB}.debug|x64.Build.0 = debug|x64
+		{98957FFE-0475-FE99-0D8D-897079EB64FB}.release|x64.ActiveCfg = release|x64
+		{98957FFE-0475-FE99-0D8D-897079EB64FB}.release|x64.Build.0 = release|x64
+		{93BF5470-FF4A-C234-085C-452974661E35}.debug|x64.ActiveCfg = debug|x64
+		{93BF5470-FF4A-C234-085C-452974661E35}.debug|x64.Build.0 = debug|x64
+		{93BF5470-FF4A-C234-085C-452974661E35}.release|x64.ActiveCfg = release|x64
+		{93BF5470-FF4A-C234-085C-452974661E35}.release|x64.Build.0 = release|x64
+		{E63E7410-5253-9CC1-1BD5-3F2187A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E63E7410-5253-9CC1-1BD5-3F2187A898F2}.debug|x64.Build.0 = debug|x64
+		{E63E7410-5253-9CC1-1BD5-3F2187A898F2}.release|x64.ActiveCfg = release|x64
+		{E63E7410-5253-9CC1-1BD5-3F2187A898F2}.release|x64.Build.0 = release|x64
+		{D9997FFE-4579-FE99-4E91-8970BAEF64FB}.debug|x64.ActiveCfg = debug|x64
+		{D9997FFE-4579-FE99-4E91-8970BAEF64FB}.debug|x64.Build.0 = debug|x64
+		{D9997FFE-4579-FE99-4E91-8970BAEF64FB}.release|x64.ActiveCfg = release|x64
+		{D9997FFE-4579-FE99-4E91-8970BAEF64FB}.release|x64.Build.0 = release|x64
+		{635EBC55-CF1E-388C-9859-810904D97C68}.debug|x64.ActiveCfg = debug|x64
+		{635EBC55-CF1E-388C-9859-810904D97C68}.debug|x64.Build.0 = debug|x64
+		{635EBC55-CF1E-388C-9859-810904D97C68}.release|x64.ActiveCfg = release|x64
+		{635EBC55-CF1E-388C-9859-810904D97C68}.release|x64.Build.0 = release|x64
+		{4CC49355-B84F-011A-C160-840E2D6B5D1A}.debug|x64.ActiveCfg = debug|x64
+		{4CC49355-B84F-011A-C160-840E2D6B5D1A}.debug|x64.Build.0 = debug|x64
+		{4CC49355-B84F-011A-C160-840E2D6B5D1A}.release|x64.ActiveCfg = release|x64
+		{4CC49355-B84F-011A-C160-840E2D6B5D1A}.release|x64.Build.0 = release|x64
+		{3F4E0C08-2B47-2B5A-5479-10DF40D10A66}.debug|x64.ActiveCfg = debug|x64
+		{3F4E0C08-2B47-2B5A-5479-10DF40D10A66}.debug|x64.Build.0 = debug|x64
+		{3F4E0C08-2B47-2B5A-5479-10DF40D10A66}.release|x64.ActiveCfg = release|x64
+		{3F4E0C08-2B47-2B5A-5479-10DF40D10A66}.release|x64.Build.0 = release|x64
+		{E73E7410-5353-9CC1-1CD5-3F2188A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E73E7410-5353-9CC1-1CD5-3F2188A898F2}.debug|x64.Build.0 = debug|x64
+		{E73E7410-5353-9CC1-1CD5-3F2188A898F2}.release|x64.ActiveCfg = release|x64
+		{E73E7410-5353-9CC1-1CD5-3F2188A898F2}.release|x64.Build.0 = release|x64
+		{1A9E7FFE-867D-FE99-8F95-8970FBF364FB}.debug|x64.ActiveCfg = debug|x64
+		{1A9E7FFE-867D-FE99-8F95-8970FBF364FB}.debug|x64.Build.0 = debug|x64
+		{1A9E7FFE-867D-FE99-8F95-8970FBF364FB}.release|x64.ActiveCfg = release|x64
+		{1A9E7FFE-867D-FE99-8F95-8970FBF364FB}.release|x64.Build.0 = release|x64
+		{1377A6F7-FF44-9AFD-E8D8-0A24D4457662}.debug|x64.ActiveCfg = debug|x64
+		{1377A6F7-FF44-9AFD-E8D8-0A24D4457662}.debug|x64.Build.0 = debug|x64
+		{1377A6F7-FF44-9AFD-E8D8-0A24D4457662}.release|x64.ActiveCfg = release|x64
+		{1377A6F7-FF44-9AFD-E8D8-0A24D4457662}.release|x64.Build.0 = release|x64
+		{E83E7410-5453-9CC1-1DD5-3F2189A898F2}.debug|x64.ActiveCfg = debug|x64
+		{E83E7410-5453-9CC1-1DD5-3F2189A898F2}.debug|x64.Build.0 = debug|x64
+		{E83E7410-5453-9CC1-1DD5-3F2189A898F2}.release|x64.ActiveCfg = release|x64
+		{E83E7410-5453-9CC1-1DD5-3F2189A898F2}.release|x64.Build.0 = release|x64
+		{B0760F12-9CD9-9EB6-455F-D76C31A16A39}.debug|x64.ActiveCfg = debug|x64
+		{B0760F12-9CD9-9EB6-455F-D76C31A16A39}.debug|x64.Build.0 = debug|x64
+		{B0760F12-9CD9-9EB6-455F-D76C31A16A39}.release|x64.ActiveCfg = release|x64
+		{B0760F12-9CD9-9EB6-455F-D76C31A16A39}.release|x64.Build.0 = release|x64
+		{E93E7410-5553-9CC1-1ED5-3F218AA898F2}.debug|x64.ActiveCfg = debug|x64
+		{E93E7410-5553-9CC1-1ED5-3F218AA898F2}.debug|x64.Build.0 = debug|x64
+		{E93E7410-5553-9CC1-1ED5-3F218AA898F2}.release|x64.ActiveCfg = release|x64
+		{E93E7410-5553-9CC1-1ED5-3F218AA898F2}.release|x64.Build.0 = release|x64
+		{EA3E7410-5653-9CC1-1FD5-3F218BA898F2}.debug|x64.ActiveCfg = debug|x64
+		{EA3E7410-5653-9CC1-1FD5-3F218BA898F2}.debug|x64.Build.0 = debug|x64
+		{EA3E7410-5653-9CC1-1FD5-3F218BA898F2}.release|x64.ActiveCfg = release|x64
+		{EA3E7410-5653-9CC1-1FD5-3F218BA898F2}.release|x64.Build.0 = release|x64
+		{B6CA251E-228B-A154-EBC5-EAD15745E630}.debug|x64.ActiveCfg = debug|x64
+		{B6CA251E-228B-A154-EBC5-EAD15745E630}.debug|x64.Build.0 = debug|x64
+		{B6CA251E-228B-A154-EBC5-EAD15745E630}.release|x64.ActiveCfg = release|x64
+		{B6CA251E-228B-A154-EBC5-EAD15745E630}.release|x64.Build.0 = release|x64
+		{29C01CF5-1523-AC99-BEA8-E44FAAEA771C}.debug|x64.ActiveCfg = debug|x64
+		{29C01CF5-1523-AC99-BEA8-E44FAAEA771C}.debug|x64.Build.0 = debug|x64
+		{29C01CF5-1523-AC99-BEA8-E44FAAEA771C}.release|x64.ActiveCfg = release|x64
+		{29C01CF5-1523-AC99-BEA8-E44FAAEA771C}.release|x64.Build.0 = release|x64
+		{8BC437FF-F74F-A5C3-0061-28B86C6B01C4}.debug|x64.ActiveCfg = debug|x64
+		{8BC437FF-F74F-A5C3-0061-28B86C6B01C4}.debug|x64.Build.0 = debug|x64
+		{8BC437FF-F74F-A5C3-0061-28B86C6B01C4}.release|x64.ActiveCfg = release|x64
+		{8BC437FF-F74F-A5C3-0061-28B86C6B01C4}.release|x64.Build.0 = release|x64
+		{0B44DFDA-F711-D3E0-E0A5-4307CC12AF45}.debug|x64.ActiveCfg = debug|x64
+		{0B44DFDA-F711-D3E0-E0A5-4307CC12AF45}.debug|x64.Build.0 = debug|x64
+		{0B44DFDA-F711-D3E0-E0A5-4307CC12AF45}.release|x64.ActiveCfg = release|x64
+		{0B44DFDA-F711-D3E0-E0A5-4307CC12AF45}.release|x64.Build.0 = release|x64
+		{4D44DFDA-3912-D3E0-22A6-43070E13AF45}.debug|x64.ActiveCfg = debug|x64
+		{4D44DFDA-3912-D3E0-22A6-43070E13AF45}.debug|x64.Build.0 = debug|x64
+		{4D44DFDA-3912-D3E0-22A6-43070E13AF45}.release|x64.ActiveCfg = release|x64
+		{4D44DFDA-3912-D3E0-22A6-43070E13AF45}.release|x64.Build.0 = release|x64
+		{90558ACE-7C22-E5D9-A53B-D38191671A68}.debug|x64.ActiveCfg = debug|x64
+		{90558ACE-7C22-E5D9-A53B-D38191671A68}.debug|x64.Build.0 = debug|x64
+		{90558ACE-7C22-E5D9-A53B-D38191671A68}.release|x64.ActiveCfg = release|x64
+		{90558ACE-7C22-E5D9-A53B-D38191671A68}.release|x64.Build.0 = release|x64
+		{C207D59F-2E72-8916-77B0-3ABCE359676B}.debug|x64.ActiveCfg = debug|x64
+		{C207D59F-2E72-8916-77B0-3ABCE359676B}.debug|x64.Build.0 = debug|x64
+		{C207D59F-2E72-8916-77B0-3ABCE359676B}.release|x64.ActiveCfg = release|x64
+		{C207D59F-2E72-8916-77B0-3ABCE359676B}.release|x64.Build.0 = release|x64
+		{AE9E8BEC-9A6C-7FF2-8300-F0186F6D5B57}.debug|x64.ActiveCfg = debug|x64
+		{AE9E8BEC-9A6C-7FF2-8300-F0186F6D5B57}.debug|x64.Build.0 = debug|x64
+		{AE9E8BEC-9A6C-7FF2-8300-F0186F6D5B57}.release|x64.ActiveCfg = release|x64
+		{AE9E8BEC-9A6C-7FF2-8300-F0186F6D5B57}.release|x64.Build.0 = release|x64
+		{ABC24EA7-1724-2CB5-A091-72670CF26274}.debug|x64.ActiveCfg = debug|x64
+		{ABC24EA7-1724-2CB5-A091-72670CF26274}.debug|x64.Build.0 = debug|x64
+		{ABC24EA7-1724-2CB5-A091-72670CF26274}.release|x64.ActiveCfg = release|x64
+		{ABC24EA7-1724-2CB5-A091-72670CF26274}.release|x64.Build.0 = release|x64
+		{86514C6D-F2B2-297B-7B20-702DE780603A}.debug|x64.ActiveCfg = debug|x64
+		{86514C6D-F2B2-297B-7B20-702DE780603A}.debug|x64.Build.0 = debug|x64
+		{86514C6D-F2B2-297B-7B20-702DE780603A}.release|x64.ActiveCfg = release|x64
+		{86514C6D-F2B2-297B-7B20-702DE780603A}.release|x64.Build.0 = release|x64
+		{EFB136B6-DB95-F70B-44F6-F15E30F9E18D}.debug|x64.ActiveCfg = debug|x64
+		{EFB136B6-DB95-F70B-44F6-F15E30F9E18D}.debug|x64.Build.0 = debug|x64
+		{EFB136B6-DB95-F70B-44F6-F15E30F9E18D}.release|x64.ActiveCfg = release|x64
+		{EFB136B6-DB95-F70B-44F6-F15E30F9E18D}.release|x64.Build.0 = release|x64
+		{725D21EB-DE73-1F81-27EB-AAA29340F008}.debug|x64.ActiveCfg = debug|x64
+		{725D21EB-DE73-1F81-27EB-AAA29340F008}.debug|x64.Build.0 = debug|x64
+		{725D21EB-DE73-1F81-27EB-AAA29340F008}.release|x64.ActiveCfg = release|x64
+		{725D21EB-DE73-1F81-27EB-AAA29340F008}.release|x64.Build.0 = release|x64
+		{8D5D4C5A-79C0-DBFE-2246-14B50E88A781}.debug|x64.ActiveCfg = debug|x64
+		{8D5D4C5A-79C0-DBFE-2246-14B50E88A781}.debug|x64.Build.0 = debug|x64
+		{8D5D4C5A-79C0-DBFE-2246-14B50E88A781}.release|x64.ActiveCfg = release|x64
+		{8D5D4C5A-79C0-DBFE-2246-14B50E88A781}.release|x64.Build.0 = release|x64
+		{C9CF909A-B587-D2E7-1E8F-AB430A666DD8}.debug|x64.ActiveCfg = debug|x64
+		{C9CF909A-B587-D2E7-1E8F-AB430A666DD8}.debug|x64.Build.0 = debug|x64
+		{C9CF909A-B587-D2E7-1E8F-AB430A666DD8}.release|x64.ActiveCfg = release|x64
+		{C9CF909A-B587-D2E7-1E8F-AB430A666DD8}.release|x64.Build.0 = release|x64
+		{E9BAC900-551C-A70E-DE89-EDC04AEADDCD}.debug|x64.ActiveCfg = debug|x64
+		{E9BAC900-551C-A70E-DE89-EDC04AEADDCD}.debug|x64.Build.0 = debug|x64
+		{E9BAC900-551C-A70E-DE89-EDC04AEADDCD}.release|x64.ActiveCfg = release|x64
+		{E9BAC900-551C-A70E-DE89-EDC04AEADDCD}.release|x64.Build.0 = release|x64
+		{DABC3371-46D3-3107-8F4A-BD28FB9F028F}.debug|x64.ActiveCfg = debug|x64
+		{DABC3371-46D3-3107-8F4A-BD28FB9F028F}.debug|x64.Build.0 = debug|x64
+		{DABC3371-46D3-3107-8F4A-BD28FB9F028F}.release|x64.ActiveCfg = release|x64
+		{DABC3371-46D3-3107-8F4A-BD28FB9F028F}.release|x64.Build.0 = release|x64
+		{51671B88-3DF6-A451-E614-B94CD282B5F7}.debug|x64.ActiveCfg = debug|x64
+		{51671B88-3DF6-A451-E614-B94CD282B5F7}.debug|x64.Build.0 = debug|x64
+		{51671B88-3DF6-A451-E614-B94CD282B5F7}.release|x64.ActiveCfg = release|x64
+		{51671B88-3DF6-A451-E614-B94CD282B5F7}.release|x64.Build.0 = release|x64
+		{0ADD6123-F6AA-5529-DF3E-C64FCBAB318E}.debug|x64.ActiveCfg = debug|x64
+		{0ADD6123-F6AA-5529-DF3E-C64FCBAB318E}.debug|x64.Build.0 = debug|x64
+		{0ADD6123-F6AA-5529-DF3E-C64FCBAB318E}.release|x64.ActiveCfg = release|x64
+		{0ADD6123-F6AA-5529-DF3E-C64FCBAB318E}.release|x64.Build.0 = release|x64
+		{9569CA49-8162-E99B-AA94-CE2096ECC8A7}.debug|x64.ActiveCfg = debug|x64
+		{9569CA49-8162-E99B-AA94-CE2096ECC8A7}.debug|x64.Build.0 = debug|x64
+		{9569CA49-8162-E99B-AA94-CE2096ECC8A7}.release|x64.ActiveCfg = release|x64
+		{9569CA49-8162-E99B-AA94-CE2096ECC8A7}.release|x64.Build.0 = release|x64
+		{8B27D913-F75E-21AB-0069-85CE6C1F48A4}.debug|x64.ActiveCfg = debug|x64
+		{8B27D913-F75E-21AB-0069-85CE6C1F48A4}.debug|x64.Build.0 = debug|x64
+		{8B27D913-F75E-21AB-0069-85CE6C1F48A4}.release|x64.ActiveCfg = release|x64
+		{8B27D913-F75E-21AB-0069-85CE6C1F48A4}.release|x64.Build.0 = release|x64
+		{8C985588-F8CF-9D1F-01DA-01436D90C418}.debug|x64.ActiveCfg = debug|x64
+		{8C985588-F8CF-9D1F-01DA-01436D90C418}.debug|x64.Build.0 = debug|x64
+		{8C985588-F8CF-9D1F-01DA-01436D90C418}.release|x64.ActiveCfg = release|x64
+		{8C985588-F8CF-9D1F-01DA-01436D90C418}.release|x64.Build.0 = release|x64
+		{9A7EB6D3-8678-DF25-6FE5-75365B7E4592}.debug|x64.ActiveCfg = debug|x64
+		{9A7EB6D3-8678-DF25-6FE5-75365B7E4592}.debug|x64.Build.0 = debug|x64
+		{9A7EB6D3-8678-DF25-6FE5-75365B7E4592}.release|x64.ActiveCfg = release|x64
+		{9A7EB6D3-8678-DF25-6FE5-75365B7E4592}.release|x64.Build.0 = release|x64
+		{0C5180FE-7830-FF99-8148-8A70EDA665FB}.debug|x64.ActiveCfg = debug|x64
+		{0C5180FE-7830-FF99-8148-8A70EDA665FB}.debug|x64.Build.0 = debug|x64
+		{0C5180FE-7830-FF99-8148-8A70EDA665FB}.release|x64.ActiveCfg = release|x64
+		{0C5180FE-7830-FF99-8148-8A70EDA665FB}.release|x64.Build.0 = release|x64
+		{0A828ACE-F64E-E5D9-1F68-D3810B941A68}.debug|x64.ActiveCfg = debug|x64
+		{0A828ACE-F64E-E5D9-1F68-D3810B941A68}.debug|x64.Build.0 = debug|x64
+		{0A828ACE-F64E-E5D9-1F68-D3810B941A68}.release|x64.ActiveCfg = release|x64
+		{0A828ACE-F64E-E5D9-1F68-D3810B941A68}.release|x64.Build.0 = release|x64
+		{92CD8207-7E9B-760D-672F-E733539C5272}.debug|x64.ActiveCfg = debug|x64
+		{92CD8207-7E9B-760D-672F-E733539C5272}.debug|x64.Build.0 = debug|x64
+		{92CD8207-7E9B-760D-672F-E733539C5272}.release|x64.ActiveCfg = release|x64
+		{92CD8207-7E9B-760D-672F-E733539C5272}.release|x64.Build.0 = release|x64
+		{E6B6252D-52CD-23C3-9B44-AFE4079AF44A}.debug|x64.ActiveCfg = debug|x64
+		{E6B6252D-52CD-23C3-9B44-AFE4079AF44A}.debug|x64.Build.0 = debug|x64
+		{E6B6252D-52CD-23C3-9B44-AFE4079AF44A}.release|x64.ActiveCfg = release|x64
+		{E6B6252D-52CD-23C3-9B44-AFE4079AF44A}.release|x64.Build.0 = release|x64
+		{6E37C1A9-DA6E-0941-E378-6D644F2F303A}.debug|x64.ActiveCfg = debug|x64
+		{6E37C1A9-DA6E-0941-E378-6D644F2F303A}.debug|x64.Build.0 = debug|x64
+		{6E37C1A9-DA6E-0941-E378-6D644F2F303A}.release|x64.ActiveCfg = release|x64
+		{6E37C1A9-DA6E-0941-E378-6D644F2F303A}.release|x64.Build.0 = release|x64
+		{658E8ACE-515B-E5D9-7A74-D38166A01A68}.debug|x64.ActiveCfg = debug|x64
+		{658E8ACE-515B-E5D9-7A74-D38166A01A68}.debug|x64.Build.0 = debug|x64
+		{658E8ACE-515B-E5D9-7A74-D38166A01A68}.release|x64.ActiveCfg = release|x64
+		{658E8ACE-515B-E5D9-7A74-D38166A01A68}.release|x64.Build.0 = release|x64
+		{28C25DAD-9482-D9E3-5DBD-2261C93C1EC0}.debug|x64.ActiveCfg = debug|x64
+		{28C25DAD-9482-D9E3-5DBD-2261C93C1EC0}.debug|x64.Build.0 = debug|x64
+		{28C25DAD-9482-D9E3-5DBD-2261C93C1EC0}.release|x64.ActiveCfg = release|x64
+		{28C25DAD-9482-D9E3-5DBD-2261C93C1EC0}.release|x64.Build.0 = release|x64
+		{4CEC160D-B8A1-8F02-4196-89D9AD4A8606}.debug|x64.ActiveCfg = debug|x64
+		{4CEC160D-B8A1-8F02-4196-89D9AD4A8606}.debug|x64.Build.0 = debug|x64
+		{4CEC160D-B8A1-8F02-4196-89D9AD4A8606}.release|x64.ActiveCfg = release|x64
+		{4CEC160D-B8A1-8F02-4196-89D9AD4A8606}.release|x64.Build.0 = release|x64
+		{474D9AE0-B3B9-55DB-7CAD-ED38E8D87743}.debug|x64.ActiveCfg = debug|x64
+		{474D9AE0-B3B9-55DB-7CAD-ED38E8D87743}.debug|x64.Build.0 = debug|x64
+		{474D9AE0-B3B9-55DB-7CAD-ED38E8D87743}.release|x64.ActiveCfg = release|x64
+		{474D9AE0-B3B9-55DB-7CAD-ED38E8D87743}.release|x64.Build.0 = release|x64
+		{BEC5F282-AABF-1BD5-932C-B2E57FC58141}.debug|x64.ActiveCfg = debug|x64
+		{BEC5F282-AABF-1BD5-932C-B2E57FC58141}.debug|x64.Build.0 = debug|x64
+		{BEC5F282-AABF-1BD5-932C-B2E57FC58141}.release|x64.ActiveCfg = release|x64
+		{BEC5F282-AABF-1BD5-932C-B2E57FC58141}.release|x64.Build.0 = release|x64
+		{85A16B39-719A-8A8B-9ACC-6F1086246A97}.debug|x64.ActiveCfg = debug|x64
+		{85A16B39-719A-8A8B-9ACC-6F1086246A97}.debug|x64.Build.0 = debug|x64
+		{85A16B39-719A-8A8B-9ACC-6F1086246A97}.release|x64.ActiveCfg = release|x64
+		{85A16B39-719A-8A8B-9ACC-6F1086246A97}.release|x64.Build.0 = release|x64
+		{E97F8A0B-D5E2-19B0-7E68-52666AAAE532}.debug|x64.ActiveCfg = debug|x64
+		{E97F8A0B-D5E2-19B0-7E68-52666AAAE532}.debug|x64.Build.0 = debug|x64
+		{E97F8A0B-D5E2-19B0-7E68-52666AAAE532}.release|x64.ActiveCfg = release|x64
+		{E97F8A0B-D5E2-19B0-7E68-52666AAAE532}.release|x64.Build.0 = release|x64
+		{252E8D28-1191-1CCD-BA16-5583A658E84F}.debug|x64.ActiveCfg = debug|x64
+		{252E8D28-1191-1CCD-BA16-5583A658E84F}.debug|x64.Build.0 = debug|x64
+		{252E8D28-1191-1CCD-BA16-5583A658E84F}.release|x64.ActiveCfg = release|x64
+		{252E8D28-1191-1CCD-BA16-5583A658E84F}.release|x64.Build.0 = release|x64
+		{BE2CA6DF-2A8E-83ED-B3FB-C99F1F5CBAAC}.debug|x64.ActiveCfg = debug|x64
+		{BE2CA6DF-2A8E-83ED-B3FB-C99F1F5CBAAC}.debug|x64.Build.0 = debug|x64
+		{BE2CA6DF-2A8E-83ED-B3FB-C99F1F5CBAAC}.release|x64.ActiveCfg = release|x64
+		{BE2CA6DF-2A8E-83ED-B3FB-C99F1F5CBAAC}.release|x64.Build.0 = release|x64
+		{D52AFF19-C1B9-88E3-6AD8-9CDE56469989}.debug|x64.ActiveCfg = debug|x64
+		{D52AFF19-C1B9-88E3-6AD8-9CDE56469989}.debug|x64.Build.0 = debug|x64
+		{D52AFF19-C1B9-88E3-6AD8-9CDE56469989}.release|x64.ActiveCfg = release|x64
+		{D52AFF19-C1B9-88E3-6AD8-9CDE56469989}.release|x64.Build.0 = release|x64
+		{9CE3BF10-0899-3806-918D-32DDFD412F0A}.debug|x64.ActiveCfg = debug|x64
+		{9CE3BF10-0899-3806-918D-32DDFD412F0A}.debug|x64.Build.0 = debug|x64
+		{9CE3BF10-0899-3806-918D-32DDFD412F0A}.release|x64.ActiveCfg = release|x64
+		{9CE3BF10-0899-3806-918D-32DDFD412F0A}.release|x64.Build.0 = release|x64
+		{1FB0DE9F-8B1A-9316-D458-44BC4002716B}.debug|x64.ActiveCfg = debug|x64
+		{1FB0DE9F-8B1A-9316-D458-44BC4002716B}.debug|x64.Build.0 = debug|x64
+		{1FB0DE9F-8B1A-9316-D458-44BC4002716B}.release|x64.ActiveCfg = release|x64
+		{1FB0DE9F-8B1A-9316-D458-44BC4002716B}.release|x64.Build.0 = release|x64
+		{FABE8479-E64D-0E43-8F6C-223E7BDA1EE9}.debug|x64.ActiveCfg = debug|x64
+		{FABE8479-E64D-0E43-8F6C-223E7BDA1EE9}.debug|x64.Build.0 = debug|x64
+		{FABE8479-E64D-0E43-8F6C-223E7BDA1EE9}.release|x64.ActiveCfg = release|x64
+		{FABE8479-E64D-0E43-8F6C-223E7BDA1EE9}.release|x64.Build.0 = release|x64
+		{82EE3030-EEFB-5E16-77E2-5A01E3EE2ACD}.debug|x64.ActiveCfg = debug|x64
+		{82EE3030-EEFB-5E16-77E2-5A01E3EE2ACD}.debug|x64.Build.0 = debug|x64
+		{82EE3030-EEFB-5E16-77E2-5A01E3EE2ACD}.release|x64.ActiveCfg = release|x64
+		{82EE3030-EEFB-5E16-77E2-5A01E3EE2ACD}.release|x64.Build.0 = release|x64
+		{63E32D46-CFF0-5B2C-58D7-5717C4E327E3}.debug|x64.ActiveCfg = debug|x64
+		{63E32D46-CFF0-5B2C-58D7-5717C4E327E3}.debug|x64.Build.0 = debug|x64
+		{63E32D46-CFF0-5B2C-58D7-5717C4E327E3}.release|x64.ActiveCfg = release|x64
+		{63E32D46-CFF0-5B2C-58D7-5717C4E327E3}.release|x64.Build.0 = release|x64
+		{1C5B40AB-08EA-C974-B108-DE6F9D76DA1A}.debug|x64.ActiveCfg = debug|x64
+		{1C5B40AB-08EA-C974-B108-DE6F9D76DA1A}.debug|x64.Build.0 = debug|x64
+		{1C5B40AB-08EA-C974-B108-DE6F9D76DA1A}.release|x64.ActiveCfg = release|x64
+		{1C5B40AB-08EA-C974-B108-DE6F9D76DA1A}.release|x64.Build.0 = release|x64
+		{AA92FC1C-16F4-D92A-9F61-20DD0BC210EA}.debug|x64.ActiveCfg = debug|x64
+		{AA92FC1C-16F4-D92A-9F61-20DD0BC210EA}.debug|x64.Build.0 = debug|x64
+		{AA92FC1C-16F4-D92A-9F61-20DD0BC210EA}.release|x64.ActiveCfg = release|x64
+		{AA92FC1C-16F4-D92A-9F61-20DD0BC210EA}.release|x64.Build.0 = release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

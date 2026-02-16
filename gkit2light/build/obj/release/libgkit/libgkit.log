@@ -1,0 +1,6 @@
+﻿  mesh.cpp
+C:\Users\xnano\Mes_docs\Master\M2\cartegraph\gkit2light\src\gKit\mesh.cpp(128,23): warning C4267: 'initialisation' : conversion de 'size_t' en 'unsigned int', perte possible de données
+glew32.lib(glew32.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR déjà défini dans opengl32.lib(OPENGL32.dll) ; seconde définition ignorée
+SDL2.lib(SDL2.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR déjà défini dans opengl32.lib(OPENGL32.dll) ; seconde définition ignorée
+SDL2_image.lib(SDL2_image.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR déjà défini dans opengl32.lib(OPENGL32.dll) ; seconde définition ignorée
+  libgkit.vcxproj -> C:\Users\xnano\Mes_docs\Master\M2\cartegraph\gkit2light\bin\libgkit.lib

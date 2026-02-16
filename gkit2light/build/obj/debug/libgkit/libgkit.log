@@ -1,0 +1,18 @@
+﻿  gltf.cpp
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(210,28): warning C4267: 'initialisation' : conversion de 'size_t' en 'unsigned int', perte possible de données
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(225,46): warning C4267: 'argument' : conversion de 'size_t' en '_Ty', perte possible de données
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(225,46): warning C4267:         with
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(225,46): warning C4267:         [
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(225,46): warning C4267:             _Ty=unsigned int
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(225,46): warning C4267:         ]
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(172,29): warning C4996: 'strdup': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _strdup. See online help for details.
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(714,100): warning C4267: 'argument' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(784,66): warning C4267: 'argument' : conversion de 'size_t' en '_Ty', perte possible de données
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(784,66): warning C4267:         with
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(784,66): warning C4267:         [
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(784,66): warning C4267:             _Ty=unsigned int
+C:\Users\xnano\Mes_docs\Master\M2\gkit2light\src\gKit\gltf.cpp(784,66): warning C4267:         ]
+glew32.lib(glew32.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR déjà défini dans opengl32.lib(OPENGL32.dll) ; seconde définition ignorée
+SDL2.lib(SDL2.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR déjà défini dans opengl32.lib(OPENGL32.dll) ; seconde définition ignorée
+SDL2_image.lib(SDL2_image.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR déjà défini dans opengl32.lib(OPENGL32.dll) ; seconde définition ignorée
+  libgkit.vcxproj -> C:\Users\xnano\Mes_docs\Master\M2\gkit2light\bin\libgkit.lib
