@@ -65,7 +65,7 @@ void main()
     
     float r = random(gl_FragCoord.xy, taaFrame);
 
-    if(0.3 > texColor.a)
+    if(r > texColor.a)
         discard;
 
     outColor = texColor;
